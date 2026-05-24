@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files
+*.parquet
+*.csv
+*.pkl
+*.h5
+data/raw/
+data/interim/
+data/processed/
+
+# Model artifacts
+models/
+*.joblib
+*.pt
+*.onnx
+
+# Logs
+*.log
+
+# Secrets
+*.pem
+*.key
+secrets/
